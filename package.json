@@ -1,0 +1,20 @@
+{
+  "name": "mike-dean",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Discord supervisor interface for the TRAVIS paper-only trading research backend",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "lint": "node scripts/lint.mjs",
+    "test": "node --test test/*.test.js",
+    "register": "node scripts/register-commands.js",
+    "mock-backend": "node test/helpers/mock-backend-cli.js"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
